@@ -1,0 +1,234 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f8f0;
+  color: #1a2035;
+}
+
+/* LA NAVBAR */
+nav {
+  background-color: #1a2035;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+}
+.logo {
+  color: rgb(241, 234, 245);
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #4fc3f7;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+nav ul a {
+  color: rgba(246, 243, 243, 0.7);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+nav ul a:hover {
+  color: #4fc3f7;
+}
+
+/* LE HERO */
+.hero {
+  background-color: #1a2035;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.hero h1 span {
+  color: #4fc3f7;
+}
+
+.hero p {
+  font-size: 18px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 32px;
+}
+
+.hero a {
+  background-color: #4fc3f7;
+  color: #1a2035;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.hero a:hover {
+  background-color: #216d91;
+}
+/* TITRE DE PAGE */
+.page-titre {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.page-titre h2 {
+  font-size: 36px;
+  color: #1a2035;
+}
+
+.page-titre p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* LA GRILLE DE CARTES */
+.grille {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  padding: 20px 40px 60px;
+}
+
+/* UNE CARTE */
+.carte {
+  background-color: white;
+  border-radius: 16px;
+  width: 280px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.carte:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(79, 195, 247, 0.3);
+  border-color: #4fc3f7;
+}
+
+.carte-haut {
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.initiales {
+  width: 100px;
+  height: 100px;
+  background-color: #4fc3f7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1a2035;
+  font-size: 22px;
+  font-weight: bold;
+}
+.kyky{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.carte-bas {
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.carte-bas h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #1a2035;
+  font-weight: bold;
+}
+
+.club {
+  color: #4fc3f7;
+  font-size: 13px;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+.age {
+  color: #888;
+  font-size: 12px;
+  margin: 0 0 14px 0;
+  font-style: italic;
+}
+
+.poste {
+  color: #4fc3f7;
+  font-size: 12px;
+  margin: 0 0 6px 0;
+  font-weight: 600;
+}
+
+.infos-joueur {
+  display: flex;
+  justify-content: space-around;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.info-item {
+  flex: 1;
+}
+
+.info-item .valeur {
+  font-size: 16px;
+  font-weight: bold;
+  color: #4fc3f7;
+  display: block;
+}
+
+.info-item .info-label {
+  font-size: 11px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* LES STATS DANS LA CARTE */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  background: linear-gradient(135deg, #f5f9ff 0%, #f0f4f8 100%);
+  border-radius: 10px;
+  padding: 14px 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.nombre {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4fc3f7;
+}
+
+.label {
+  font-size: 11px;
+  color: #888;
+  margin-top: 3px;
+  font-weight: 500;
+}
